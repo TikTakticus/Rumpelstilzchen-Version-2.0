@@ -118,7 +118,7 @@ GEMINI_API_KEY=DEIN_ECHTER_SCHLUESSEL
 ```bash
 python3 system_echse/main.py
 ```
-Beim Start führt das Programm automatisch einen kurzen Selbsttest für ein Dorf (*Obernzell*) und eine Stadt (*Berlin*) aus und startet danach den lokalen Webserver.
+Beim Start führt das Programm automatisch einen kurzen Selbsttest für ein Dorf (*Hinterdupfing*) und eine Stadt (*Berlin*) aus und startet danach den lokalen Webserver.
 
 **Schritt 3 – Im Browser öffnen:**
 Gib in die Adresszeile deines Browsers ein:
