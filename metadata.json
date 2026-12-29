@@ -1,0 +1,6 @@
+{
+  "name": "Rumpelstilzchen",
+  "description": "Globales Open-Source-Intelligence & Satelliten-Telemetrie Lagezentrum für Echtzeit-Aufklärung, Orbitalverfolgung, Erdbebenüberwachung und KI-Bedrohungsanalyse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

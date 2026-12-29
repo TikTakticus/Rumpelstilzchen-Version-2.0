@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Recon Ring -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00F0FF" />
+    <!-- Inner Telemetry Ring -->
+    <path
+        android:pathData="M54,34 A20,20 0 1,0 54,74 A20,20 0 1,0 54,34"
+        android:strokeWidth="1.2"
+        android:strokeColor="#8000FF9D" />
+    <!-- Tactical Reticle Crosshairs -->
+    <path
+        android:pathData="M54,18 L54,28 M54,80 L54,90 M18,54 L28,54 M80,54 L90,54"
+        android:strokeWidth="2"
+        android:strokeColor="#00F0FF" />
+    <!-- Central Target Core -->
+    <path
+        android:pathData="M54,49 A5,5 0 1,0 54,59 A5,5 0 1,0 54,49"
+        android:fillColor="#00FF9D" />
+    <!-- Satellite Solar Array Wings -->
+    <path
+        android:pathData="M44,52 L36,46 L38,43 L46,49 Z"
+        android:fillColor="#00F0FF" />
+    <path
+        android:pathData="M64,56 L72,62 L70,65 L62,59 Z"
+        android:fillColor="#00F0FF" />
+    <!-- Radar Sweep Beam Arc -->
+    <path
+        android:pathData="M54,54 L75,33"
+        android:strokeWidth="2"
+        android:strokeColor="#00FF9D" />
+</vector>
