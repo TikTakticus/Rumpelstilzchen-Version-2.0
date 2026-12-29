@@ -67,7 +67,7 @@ In diesem Projekt stecken zwei Werkzeuge für **OSINT** *(kurz für „Open Sour
 
 ### B. Lokales Web-Dashboard „System Echse“ (Ordner `system_echse/`)
 
-- **Ortssuche & automatische Dorf-/Stadt-Umschaltung:** Gib oben einen Ort ein (Standard: *Obernzell*) und klicke auf **Erfassen**. Hat der Ort weniger als 15.000 Einwohner, wechselt die Oberfläche auf ein rundes Radar-Bild und blendet Stadt-Kacheln (ÖPNV, News) komplett aus. Ab 15.000 Einwohnern erscheinen automatisch alle Kacheln im Raster.
+- **Ortssuche & automatische Dorf-/Stadt-Umschaltung:** Gib oben einen Ort ein (Standard: Berlin) und klicke auf **Erfassen**. Hat der Ort weniger als 15.000 Einwohner, wechselt die Oberfläche auf ein rundes Radar-Bild und blendet Stadt-Kacheln (ÖPNV, News) komplett aus. Ab 15.000 Einwohnern erscheinen automatisch alle Kacheln im Raster.
 - **Detail-Schalter (`MAKRO`, `MESO`, `MIKRO`):** Schalten zwischen großräumiger Region, Bezirk und Nahbereich um.
 - **Eingebauter Datenmüll-Filter („Silent Parser“):** Sortiert Meldungen ohne gültige Uhrzeit, ohne gültige Koordinaten, außerhalb des Suchradius oder mit unmöglichen Messwerten (z. B. -100 °C) automatisch aus.
 - **Kacheln blenden sich selbst aus:** Liefert eine Quelle keine Daten, verschwindet die Kachel komplett statt leer herumzustehen.
