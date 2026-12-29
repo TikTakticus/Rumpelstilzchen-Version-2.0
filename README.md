@@ -75,9 +75,9 @@ In diesem Projekt stecken zwei Werkzeuge für **OSINT** *(kurz für „Open Sour
 
 ---
 
-## 3. Was du vorher brauchst & Schnellstart
+## 3. Download, Voraussetzungen & Schnellstart
 
-### Variante 1: Android-App „Rumpelstilzchen“ bauen und starten
+### Variante 1: Android-App „Rumpelstilzchen“ herunterladen, bauen und starten
 
 **Das brauchst du vorher:**
 - Ein Computer mit Windows, macOS oder Linux (keine Admin-Rechte nötig).
@@ -138,7 +138,16 @@ http://localhost:8080
 
 ---
 
-## 5. Lizenz & Hinweis
+## 5. Lizenz, Copyright & rechtlicher Hinweis
 
-- Im Projekt ist aktuell **keine eigene Lizenzdatei (`LICENSE`)** hinterlegt. Wenn du das Projekt auf GitHub veröffentlichst, füge bei Bedarf eine passende Lizenzdatei hinzu.
-- **Wichtiger Nutzungshinweis:** Alle echten Live-Daten stammen aus frei zugänglichen Quellen (Open-Meteo, WhereTheISS, USGS, ArcGIS, CartoDB, OpenTopoMap). Alle taktischen Dossiers, Funk-Anzeigen, Einsatz-Beispiele und 5–100-Jahres-Prognosen sind lokale Modell- und Übungsdaten ohne Anspruch auf reale Behörden- oder Nachrichtendienst-Genauigkeit.
+**Copyright © 2026 Tiktakticus**
+
+Dieses Projekt ist unter der **MIT-Lizenz** veröffentlicht – den vollständigen Lizenztext findest du in der Datei [LICENSE](./LICENSE).
+
+Du darfst dieses Programm kostenlos nutzen, kopieren und anpassen – solange der Copyright-Hinweis (`Tiktakticus`) erhalten bleibt.
+
+**Haftung & Drittanbieter:**
+- Nutzung auf eigene Gefahr, ohne Gewährleistung.
+- Eingebundene Datenquellen, Karten, Dienste oder Marken Dritter gehören ihren jeweiligen Eigentümern; es besteht keine offizielle Verbindung zu diesen Anbietern.
+- **Genutzte Live-Quellen im Code:** Open-Meteo (Ortssuche & Wetter), WhereTheISS (Position der Raumstation ISS), USGS (weltweite Erdbeben), ArcGIS World Imagery, CartoDB Dark Matter und OpenTopoMap (Kartenkacheln) sowie optional die Google Gemini API (nur mit eigenem Schlüssel).
+- **Hinweis zu Übungs- und Demo-Bereichen:** Alle taktischen Dossiers, Funk-Anzeigen, Einsatz-Beispiele und 5–100-Jahres-Prognosen werden lokal im Programm erzeugt und stellen keine echten Behörden-, Polizei- oder Nachrichtendienst-Daten dar.
