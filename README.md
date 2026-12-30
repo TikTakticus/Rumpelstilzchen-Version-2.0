@@ -16,7 +16,7 @@ In diesem Projekt stecken zwei Werkzeuge für **OSINT** *(kurz für „Open Sour
 ### A. Android-App „Rumpelstilzchen“
 
 #### Obere Leiste (immer sichtbar)
-- **Orts-Feld / Lupe:** Öffnet die weltweite Suche für jede Stadt, Gemeinde und jedes Dorf (über Open-Meteo). Darunter findest du Schnellwahl-Knöpfe (z. B. *Obernzell, Passau, Windorf, Vilshofen, Berlin, München, Köln, Hamburg, Washington, Kyiv, Tokyo, Geneva*) sowie deine gespeicherten Orte.
+- **Orts-Feld / Lupe:** Öffnet die weltweite Suche für jede Stadt, Gemeinde und jedes Dorf (über Open-Meteo). Darunter findest du Schnellwahl-Knöpfe (z. B. Berlin, München, Köln, Hamburg, Washington, Kyiv, Tokyo, Geneva*) sowie deine gespeicherten Orte.
 - **Lesezeichen-Symbol:** Speichert den aktuellen Ort direkt auf deinem Handy, damit deine Favoriten nach dem Schließen der App nicht verloren gehen. Nochmal antippen entfernt ihn wieder.
 - **Kreispfeil (Aktualisieren):** Lädt Wetter, ISS-Position und Erdbeben sofort neu.
 - **Uhrzeit oben rechts:** Zeigt dir die aktuelle Ortszeit am gewählten Ort und daneben **UTC** *(die einheitliche Weltzeit – wie eine gemeinsame Uhr, nach der sich alle Länder und Wetterdienste richten)*.
